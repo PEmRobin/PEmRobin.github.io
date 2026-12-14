@@ -1,0 +1,46 @@
+<footer class="site-footer h-card">
+  <div class="wrapper">
+    <div class="footer-col-wrapper">
+
+      <div class="footer-col footer-col-1">
+        <ul class="contact-list">
+          <li class="p-name">{{ site.author | default: site.title }}</li>
+          {%- if site.email -%}<li><a href="mailto:{{ site.email }}">{{ site.email }}</a></li>{%- endif -%}
+        </ul>
+      </div>
+
+      <div class="footer-col footer-col-2">
+        <ul class="contact-list">
+          {%- if site.cv_path and site.cv_path != "" -%}<li><a href="{{ site.cv_path | relative_url }}">CV (PDF)</a></li>{%- endif -%}
+          {%- if site.scholar_url and site.scholar_url != "" -%}<li><a href="{{ site.scholar_url }}">Google Scholar</a></li>{%- endif -%}
+          {%- if site.orcid_url and site.orcid_url != "" -%}<li><a href="{{ site.orcid_url }}">ORCID</a></li>{%- endif -%}
+          {%- if site.bluesky_url and site.bluesky_url != "" -%}<li><a href="{{ site.bluesky_url }}">Bluesky</a></li>{%- endif -%}
+        </ul>
+        {%- if site.github_username and site.github_username != "" -%}
+        <ul class="social-media-list">
+          <li><a href="https://github.com/{{ site.github_username }}" aria-label="GitHub" title="GitHub">{% include icon-github.html %}</a></li>
+        </ul>
+        {%- endif -%}
+      </div>
+
+      <div class="footer-col footer-col-3">
+        <p>{{ site.description | escape }}</p>
+      </div>
+
+    </div>
+  </div>
+</footer>
+
+{%- comment -%} LaTeX maths rendering. Use $ ... $ for inline and $$ ... $$ for display. {%- endcomment -%}
+<script>
+  window.MathJax = {
+    tex: {
+      inlineMath:  [['$', '$'], ['\\(', '\\)']],
+      displayMath: [['$$', '$$'], ['\\[', '\\]']]
+    },
+    options: {
+      skipHtmlTags: ['script', 'noscript', 'style', 'textarea', 'pre', 'code']
+    }
+  };
+</script>
+<script id="MathJax-script" async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>

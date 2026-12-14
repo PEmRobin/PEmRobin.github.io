@@ -1,0 +1,480 @@
+---
+# Front matter to tell Jekyll to process this file.
+---
+
+// ---- Palette overrides (minimal / neutral) ----------------------------------
+$base-font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
+  Helvetica, Arial, sans-serif !default;
+$text-color:       #1b1b1b !default;
+$background-color: #ffffff !default;
+$brand-color:      #3d6070 !default;   // slate — used for accents (labels, borders, CTAs)
+$link-base-color:  #587178 !default;   // teal (from the banner) — all clickable links
+$link-visited-color: #587178 !default;
+$grey-color:       #6a6a6a !default;
+$grey-color-light: #ededed !default;
+$content-width:    920px !default;
+$on-palm:          600px !default;
+$on-laptop:        920px !default;
+
+@import "minima";
+
+// ---- Global tone ------------------------------------------------------------
+body {
+  color: $text-color;
+  line-height: 1.6;
+}
+
+.site-header {
+  border-top: none;
+  border-bottom: none;
+  min-height: 0;
+  background: #fff;
+}
+
+// Site-wide banner masthead: sits above the nav on every page.
+.site-banner {
+  position: relative;
+  margin: 1rem 0 1.2rem;
+}
+.banner-link { display: block; }
+a.banner-link, a.banner-link:hover { text-decoration: none; }
+.site-banner img {
+  width: 100%;
+  height: auto;
+  display: block;
+  border-radius: 4px;
+}
+
+// Your name, laid over the bottom-left of the banner on a soft white panel.
+.banner-name {
+  position: absolute;
+  left: 1.1rem;
+  bottom: 1.1rem;
+  padding: 0.3rem 0.95rem 0.4rem;
+  background: rgba(255, 255, 255, 0.8);
+  -webkit-backdrop-filter: blur(3px);
+  backdrop-filter: blur(3px);
+  border-radius: 6px;
+  font-size: 2.1rem;
+  font-weight: 600;
+  letter-spacing: 0.01em;
+  line-height: 1.2;
+  color: $text-color;
+}
+
+// Menu, laid over the top-right of the banner on the same kind of panel.
+.site-banner .site-nav {
+  position: absolute;
+  top: 0.9rem;
+  right: 0.9rem;
+  float: none;
+  line-height: 1.5;
+  padding: 0.3rem 0.9rem;
+  background: rgba(255, 255, 255, 0.8);
+  -webkit-backdrop-filter: blur(3px);
+  backdrop-filter: blur(3px);
+  border: none;
+  border-radius: 6px;
+}
+.site-banner .site-nav .page-link { margin-left: 0; margin-right: 0; }
+.site-banner .site-nav .page-link + .page-link { margin-left: 18px; }
+
+@media (max-width: $on-palm) {
+  .banner-name { font-size: 1.35rem; left: 0.6rem; bottom: 0.6rem; padding: 0.2rem 0.6rem 0.25rem; }
+  .site-banner .site-nav { top: 0.5rem; right: 0.5rem; padding: 0; }
+  .site-banner .site-nav .page-link + .page-link { margin-left: 0; }
+}
+
+.site-title,
+.site-title:visited {
+  font-weight: 600;
+  letter-spacing: 0.01em;
+  color: $text-color;
+}
+
+.site-nav .page-link {
+  color: $text-color;
+  margin-left: 22px;
+  &:hover { color: $brand-color; text-decoration: none; }
+  &.active { font-weight: 700; }
+}
+
+h1, h2, h3 { font-weight: 600; letter-spacing: -0.01em; }
+
+// Clickable links: distinct colour + a faint underline in the same colour
+// (full-strength on hover). $link-base-color (set at the top) controls the hue.
+a,
+a:visited {
+  color: $link-base-color;
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 0.15em;
+  text-decoration-color: color-mix(in srgb, currentColor 35%, transparent);
+}
+a:hover {
+  color: $link-base-color;
+  text-decoration-color: currentColor;
+}
+
+// Structural links that shouldn't be underlined (menu, logo, icon links).
+.site-title,
+.site-nav .page-link,
+.social-media-list a,
+.p-links a {
+  text-decoration: none;
+}
+
+// ---- Homepage intro ---------------------------------------------------------
+.lede {
+  font-size: 1.22rem;
+  line-height: 1.55;
+  color: #2b2b2b;
+  max-width: 42em;
+  margin: 0 0 1.4rem;
+}
+.intro-block { margin-bottom: 3.2rem; }
+.section-label {
+  text-transform: uppercase;
+  letter-spacing: 0.14em;
+  font-size: 0.78rem;
+  color: $grey-color;
+  margin-bottom: 1.6rem;
+  border-bottom: 1px solid $grey-color-light;
+  padding-bottom: 0.5rem;
+}
+
+// ---- Alternating research rows ---------------------------------------------
+.research-row {
+  display: flex;
+  gap: 2.6rem;
+  align-items: center;
+  margin: 2.6rem 0 3.2rem;
+}
+.research-row:nth-child(even) { flex-direction: row-reverse; }
+
+.research-row .r-text  { flex: 1 1 50%; }
+.research-row .r-image { flex: 1 1 50%; }
+
+// Homepage research-interest rows: give the text a bit more width than the figure.
+.interest-row .r-text  { flex: 1 1 58%; }
+.interest-row .r-image { flex: 1 1 42%; }
+
+.research-row .r-image img {
+  width: 100%;
+  height: auto;
+  border-radius: 4px;
+  display: block;
+}
+
+// Research projects tab: cap both width and height so tall figures don't
+// dominate their row (aspect ratio preserved, image centred in its column).
+.research-row.project-row .r-image img {
+  width: auto;
+  max-width: 100%;
+  max-height: 180px;
+  height: auto;
+  margin: 0 auto;
+}
+.research-row h3 { margin: 0 0 0.6rem; font-size: 1.32rem; }
+.research-row p  { margin: 0 0 0.8rem; color: #333; }
+.research-row .r-more {
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: $link-base-color;
+}
+
+@media (max-width: $on-palm) {
+  .research-row,
+  .research-row:nth-child(even) { flex-direction: column; }
+}
+
+// ---- Single post ------------------------------------------------------------
+.post-summary {
+  background: #f4f6f7;
+  border-left: 3px solid $brand-color;
+  border-radius: 4px;
+  padding: 1rem 1.2rem 1.1rem;
+  margin: 0 0 1.8rem;
+}
+.post-summary .summary-label {
+  display: block;
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+  font-size: 0.7rem;
+  font-weight: 700;
+  color: $brand-color;
+  margin-bottom: 0.4rem;
+}
+.post-summary p { margin: 0; font-size: 1.05rem; color: #2b2b2b; }
+
+.post-hero {
+  width: auto;
+  max-width: 100%;
+  max-height: 250px;      // height limit for the top image (aspect ratio kept)
+  height: auto;
+  border-radius: 4px;
+  margin: 0.6rem auto 1.8rem;   // auto centres it when narrower than the column
+  display: block;
+}
+.paper-link {
+  margin-top: 2rem;
+  padding-top: 1.2rem;
+  border-top: 1px solid $grey-color-light;
+  font-weight: 600;
+}
+.paper-link a { color: $link-base-color; }
+
+// Footnotes (kramdown wraps them in .footnotes at the end of the post)
+.footnotes {
+  margin-top: 2.6rem;
+  padding-top: 1rem;
+  border-top: 1px solid $grey-color-light;
+  font-size: 0.8rem;
+  line-height: 1.5;
+  color: $grey-color;
+}
+.footnotes ol { margin-bottom: 0; }
+.footnotes p { margin-bottom: 0.4rem; }
+
+// In-body figures: centre every image (and its italic caption line).
+.post-body img {
+  display: block;
+  margin: 1.6rem auto;
+  max-width: 100%;
+  height: auto;
+  border-radius: 4px;
+}
+.post-body p:has(img) { text-align: center; }
+.post-body p:has(img) em {
+  display: block;
+  margin-top: 0.4rem;
+  color: $grey-color;
+  font-size: 0.86rem;
+}
+
+// ---- Post / research list ---------------------------------------------------
+.project-list { list-style: none; margin-left: 0; padding-left: 0; }
+.project-list > li {
+  padding: 1.3rem 0;
+  border-bottom: 1px solid $grey-color-light;
+}
+.project-list h2 { font-size: 1.28rem; margin: 0 0 0.3rem; }
+.project-list .p-meta { color: $grey-color; font-size: 0.85rem; margin: 0 0 0.5rem; }
+.project-list p { margin: 0; color: #333; }
+
+// ---- Publications -----------------------------------------------------------
+.pub-list { list-style: none; margin-left: 0; padding-left: 0; }
+.pub-list > li {
+  padding: 0.85rem 0;
+  border-bottom: 1px solid $grey-color-light;
+  line-height: 1.5;
+}
+.pub-list .pub-venue { color: $grey-color; font-style: italic; }
+.pub-list .pub-tag {
+  display: inline-block;
+  font-size: 0.7rem;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  color: $brand-color;
+  border: 1px solid $brand-color;
+  border-radius: 3px;
+  padding: 0.05rem 0.4rem;
+  margin-left: 0.3rem;
+  vertical-align: middle;
+}
+.pub-year {
+  margin-top: 2rem;
+  font-weight: 600;
+  color: $grey-color;
+  font-size: 0.9rem;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+}
+
+// ---- People -----------------------------------------------------------------
+.person {
+  display: flex;
+  gap: 2rem;
+  align-items: flex-start;
+  margin-bottom: 2.4rem;
+}
+.person img {
+  width: 180px;
+  border-radius: 4px;
+  flex: 0 0 auto;
+}
+.person .p-body h3 { margin: 0 0 0.2rem; }
+.person .p-body .p-role { color: $grey-color; margin: 0 0 0.8rem; }
+
+.notice {
+  display: inline-block;
+  background: #fff6e5;
+  border: 1px solid #f0d089;
+  color: #8a6d1f;
+  border-radius: 4px;
+  padding: 0.4rem 0.8rem;
+  margin: 0 0 1.2rem;
+  font-size: 0.9rem;
+}
+
+.callout {
+  background: #f7f8f9;
+  border-left: 3px solid $brand-color;
+  padding: 1.1rem 1.3rem;
+  border-radius: 3px;
+  margin: 2rem 0;
+}
+
+@media (max-width: $on-palm) {
+  .person { flex-direction: column; }
+  .person img { width: 160px; }
+}
+
+.p-links { color: $grey-color; font-size: 0.95rem; }
+
+// ---- Social logo icons ------------------------------------------------------
+// Applies in the footer and on the People contact line.
+.svg-icon {
+  height: 20px;
+  width: auto;          // keep aspect ratio (Bluesky logo is not square)
+  color: $grey-color;
+  fill: currentColor;
+  vertical-align: middle;
+  padding: 0;
+}
+a:hover .svg-icon { color: $brand-color; }
+
+.social-media-list {
+  list-style: none;
+  margin: 0 0 0.4rem;
+  padding: 0;
+}
+.social-media-list li {
+  display: inline-block;
+  margin: 0 0.7rem 0 0;
+}
+
+.p-links .svg-icon { height: 18px; }
+
+// ---- Footer 3-column layout -------------------------------------------------
+.site-footer .footer-col-wrapper {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 2rem;
+  margin-left: 0;
+  color: $grey-color;
+  font-size: 0.95rem;
+}
+.site-footer .footer-col {
+  float: none;
+  width: auto;
+  padding: 0;
+  margin: 0;
+  flex: 1 1 180px;
+}
+.site-footer .footer-col-3 { flex: 1.5 1 240px; }
+.site-footer .contact-list {
+  list-style: none;
+  margin: 0 0 0.4rem;
+  padding: 0;
+}
+.site-footer .p-name { font-weight: 600; color: $text-color; }
+
+@media (max-width: $on-palm) {
+  .site-footer .footer-col-wrapper { flex-direction: column; gap: 1.2rem; }
+}
+
+// ---- Homepage "about" block (photo + short bio) -----------------------------
+// The photo floats left, so the text starts beside it and wraps underneath.
+.about {
+  margin: 1.2rem 0 2.6rem;
+}
+.about::after { content: ""; display: table; clear: both; }
+.about-photo {
+  float: left;
+  width: 200px;
+  margin: 0.35rem 1.8rem 0.8rem 0;
+  border-radius: 4px;
+}
+.about-text p { color: #333; }
+.about-links { color: $grey-color; font-size: 0.95rem; }
+.about-links a { text-decoration: none; }
+
+@media (max-width: $on-palm) {
+  .about-photo { width: 140px; margin-right: 1.1rem; }
+}
+
+// ---- Publications & teaching -----------------------------------------------
+.pub-note { color: $grey-color; font-size: 0.95rem; }
+.page-content h2 {
+  font-size: 1rem;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: $grey-color;
+  margin-top: 2.2rem;
+  border-bottom: 1px solid $grey-color-light;
+  padding-bottom: 0.3rem;
+}
+.page-content li { margin-bottom: 0.7rem; line-height: 1.5; }
+
+.course-note { color: $grey-color; }
+.teaching-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.95rem;
+}
+.teaching-table th,
+.teaching-table td {
+  padding: 0.55rem 0.7rem;
+  border: none;
+  border-bottom: 1px solid $grey-color-light;
+  text-align: left;
+  background: none;
+}
+.teaching-table th { font-weight: 600; color: $grey-color; }
+
+// ---- Homepage CV section -----------------------------------------------------
+.cv-block { margin: 0 0 3.4rem; max-width: 46em; }
+.cv-block p { color: #333; }
+.cv-links {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.7rem 1rem;
+  margin-top: 1rem;
+}
+.cv-links a.cv-button,
+.cv-links a.cv-button:visited {
+  display: inline-block;
+  padding: 0.45rem 1rem;
+  border: 1px solid $brand-color;
+  border-radius: 4px;
+  color: $brand-color;
+  font-weight: 600;
+  font-size: 0.95rem;
+  text-decoration: none;
+}
+.cv-links a.cv-button:hover { background: $brand-color; color: #fff; }
+.cv-email { color: $grey-color; font-size: 0.95rem; }
+
+// ---- Figure credit line on project pages ----------------------------------------
+.fig-credit { font-size: 0.82rem; color: $grey-color; margin-top: 1.6rem; }
+.fig-credit em { font-style: normal; }
+
+// ---- Teaching list --------------------------------------------------------------
+.teaching-list { list-style: none; margin-left: 0; }
+.teaching-list li {
+  padding: 0.7rem 0;
+  border-bottom: 1px solid $grey-color-light;
+  margin: 0;
+}
+.teaching-list strong { font-weight: 600; color: $brand-color; }
+
+// Phone menu: solid white with a light shadow once opened, so the page doesn't show through.
+.site-banner .site-nav { z-index: 10; }
+@media (max-width: $on-palm) {
+  .site-banner .site-nav:has(.nav-trigger:checked) {
+    background: #fff;
+    box-shadow: 0 4px 14px rgba(0, 0, 0, 0.12);
+  }
+}

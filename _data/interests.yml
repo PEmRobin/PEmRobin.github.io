@@ -1,0 +1,27 @@
+# Broad research interests shown on the HOME page as alternating text / image blocks.
+# To edit: change the text, or replace the image file in /assets/images/
+# (keep the same file name, or change the `image:` path below).
+
+- title: Ions, membranes and living matter
+  image: /assets/images/interest-ions.svg
+  body: >-
+    How do ionic and osmotic flows couple, mechanically or electrically, to
+    biological structures — from single proteins and membranes to whole cells
+    and tissues? I develop theories of ion transport at the molecular scale,
+    from angstrom-scale channels to biological nanopores, and ask how these
+    fluxes feed back on the structures they flow through.
+
+- title: Physics of morphogenesis
+  image: /assets/images/interest-morphogenesis.svg
+  body: >-
+    How do cells cooperate to build an organ, and which physical strategies let
+    a tissue produce new shapes? Working closely with experimental groups, I
+    build minimal models of tissue mechanics, swelling and mechanosensing to
+    understand how organs such as intestinal crypts acquire their form robustly.
+
+- title: Osmoregulation
+  image: /assets/images/interest-osmoregulation.svg
+  body: >-
+    Every organism must control the composition of its internal fluids. I am
+    interested in the physical principles behind osmoregulation: how cells and
+    tissues sense and regulate water and ion content, and what this costs them.

@@ -1,0 +1,577 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="Layer_1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:c2pa="http://c2pa.org/manifest" version="1.1" viewBox="0 0 640 400">
+  <!-- Generator: Adobe Illustrator 29.0.1, SVG Export Plug-In . SVG Version: 2.1.0 Build 192)  -->
+  <defs>
+    <style>
+      .st0, .st1, .st2, .st3, .st4, .st5, .st6, .st7, .st8 {
+        fill: none;
+      }
+
+      .st9 {
+        fill: #c98b5b;
+        fill-opacity: .3;
+      }
+
+      .st9, .st10 {
+        stroke-opacity: .6;
+        stroke-width: 1.1px;
+      }
+
+      .st9, .st10, .st4, .st11 {
+        stroke-linejoin: round;
+      }
+
+      .st9, .st10, .st11 {
+        stroke: #3d6070;
+      }
+
+      .st12 {
+        fill: #f4f6f7;
+      }
+
+      .st13, .st14, .st15 {
+        font-family: Helvetica, Helvetica;
+      }
+
+      .st13, .st15 {
+        font-size: 15px;
+      }
+
+      .st13, .st16 {
+        fill: #ecb01e;
+      }
+
+      .st14 {
+        fill: #7d898e;
+        font-size: 16px;
+      }
+
+      .st14, .st15 {
+        isolation: isolate;
+      }
+
+      .st17 {
+        fill: url(#radial-gradient30);
+      }
+
+      .st18 {
+        fill: url(#radial-gradient31);
+      }
+
+      .st19 {
+        fill: url(#radial-gradient23);
+      }
+
+      .st20 {
+        fill: url(#radial-gradient22);
+      }
+
+      .st21 {
+        fill: url(#radial-gradient20);
+      }
+
+      .st22 {
+        fill: url(#radial-gradient26);
+      }
+
+      .st23 {
+        fill: url(#radial-gradient25);
+      }
+
+      .st24 {
+        fill: url(#radial-gradient24);
+      }
+
+      .st25 {
+        fill: url(#radial-gradient27);
+      }
+
+      .st26 {
+        fill: url(#radial-gradient21);
+      }
+
+      .st27 {
+        fill: url(#radial-gradient28);
+      }
+
+      .st28 {
+        fill: url(#radial-gradient29);
+      }
+
+      .st29 {
+        fill: url(#radial-gradient16);
+      }
+
+      .st30 {
+        fill: url(#radial-gradient17);
+      }
+
+      .st31 {
+        fill: url(#radial-gradient12);
+      }
+
+      .st32 {
+        fill: url(#radial-gradient15);
+      }
+
+      .st33 {
+        fill: url(#radial-gradient18);
+      }
+
+      .st34 {
+        fill: url(#radial-gradient10);
+      }
+
+      .st35 {
+        fill: url(#radial-gradient19);
+      }
+
+      .st36 {
+        fill: url(#radial-gradient13);
+      }
+
+      .st37 {
+        fill: url(#radial-gradient11);
+      }
+
+      .st38 {
+        fill: url(#radial-gradient14);
+      }
+
+      .st39, .st15 {
+        fill: #b4433a;
+      }
+
+      .st1 {
+        stroke-width: 1.7px;
+      }
+
+      .st1, .st2, .st40, .st5, .st6 {
+        stroke: #24343b;
+      }
+
+      .st2 {
+        stroke-width: 1.3px;
+      }
+
+      .st41 {
+        fill: url(#radial-gradient);
+      }
+
+      .st42 {
+        fill: #e3eef1;
+      }
+
+      .st3 {
+        stroke: #8b979c;
+        stroke-miterlimit: 10;
+        stroke-width: 2px;
+      }
+
+      .st10, .st43 {
+        fill-opacity: .5;
+      }
+
+      .st10, .st11 {
+        fill: #587178;
+      }
+
+      .st43 {
+        fill: #24343b;
+      }
+
+      .st44 {
+        fill: url(#radial-gradient1);
+      }
+
+      .st45 {
+        fill: url(#radial-gradient6);
+      }
+
+      .st46 {
+        fill: url(#radial-gradient9);
+      }
+
+      .st47 {
+        fill: url(#radial-gradient8);
+      }
+
+      .st48 {
+        fill: url(#radial-gradient3);
+      }
+
+      .st49 {
+        fill: url(#radial-gradient2);
+      }
+
+      .st50 {
+        fill: url(#radial-gradient5);
+      }
+
+      .st51 {
+        fill: url(#radial-gradient4);
+      }
+
+      .st52 {
+        fill: url(#radial-gradient7);
+      }
+
+      .st4 {
+        stroke: #ecb01e;
+        stroke-width: 2.3px;
+      }
+
+      .st11 {
+        fill-opacity: .6;
+        stroke-width: 1.6px;
+      }
+
+      .st53 {
+        fill: #8b979c;
+      }
+
+      .st40 {
+        fill: #fbfcfc;
+      }
+
+      .st40, .st6 {
+        stroke-width: 1.5px;
+      }
+
+      .st5 {
+        stroke-opacity: .4;
+      }
+
+      .st6 {
+        stroke-dasharray: 3 2.5;
+      }
+
+      .st54 {
+        clip-path: url(#clippath);
+      }
+
+      .st7 {
+        stroke-width: 4px;
+      }
+
+      .st7, .st8 {
+        stroke: #b4433a;
+        stroke-linecap: round;
+      }
+
+      .st8 {
+        stroke-width: 5.5px;
+      }
+    </style>
+    <radialGradient id="radial-gradient" cx="20.5" cy="600.3" fx="20.5" fy="600.3" r=".5" gradientTransform="translate(-135.7 6833.2) scale(11 -11)" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#f3d36b"/>
+      <stop offset="1" stop-color="#f3d36b" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="radial-gradient1" cx="20.5" cy="600.3" fx="20.5" fy="600.3" r=".5" gradientTransform="translate(-124.4 6851.7) scale(11 -11)" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#f3d36b"/>
+      <stop offset="1" stop-color="#f3d36b" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="radial-gradient2" cx="20.5" cy="600.3" fx="20.5" fy="600.3" r=".5" gradientTransform="translate(-116 6867) scale(11 -11)" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#f3d36b"/>
+      <stop offset="1" stop-color="#f3d36b" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="radial-gradient3" cx="20.5" cy="600.3" fx="20.5" fy="600.3" r=".5" gradientTransform="translate(-108.3 6881.2) scale(11 -11)" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#f3d36b"/>
+      <stop offset="1" stop-color="#f3d36b" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="radial-gradient4" cx="20.5" cy="600.3" fx="20.5" fy="600.3" r=".5" gradientTransform="translate(-100 6895.3) scale(11 -11)" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#f3d36b"/>
+      <stop offset="1" stop-color="#f3d36b" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="radial-gradient5" cx="20.5" cy="600.3" fx="20.5" fy="600.3" r=".5" gradientTransform="translate(-90.3 6909.2) scale(11 -11)" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#f3d36b"/>
+      <stop offset="1" stop-color="#f3d36b" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="radial-gradient6" cx="20.5" cy="600.3" fx="20.5" fy="600.3" r=".5" gradientTransform="translate(-76.8 6922.2) scale(11 -11)" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#f3d36b"/>
+      <stop offset="1" stop-color="#f3d36b" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="radial-gradient7" cx="20.5" cy="600.3" fx="20.5" fy="600.3" r=".5" gradientTransform="translate(-56.4 6928.9) scale(11 -11)" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#f3d36b"/>
+      <stop offset="1" stop-color="#f3d36b" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="radial-gradient8" cx="20.5" cy="600.3" fx="20.5" fy="600.3" r=".5" gradientTransform="translate(-35.7 6923.2) scale(11 -11)" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#f3d36b"/>
+      <stop offset="1" stop-color="#f3d36b" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="radial-gradient9" cx="20.5" cy="600.3" fx="20.5" fy="600.3" r=".5" gradientTransform="translate(-21.7 6910.4) scale(11 -11)" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#f3d36b"/>
+      <stop offset="1" stop-color="#f3d36b" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="radial-gradient10" cx="20.5" cy="600.3" fx="20.5" fy="600.3" r=".5" gradientTransform="translate(-11.9 6896.7) scale(11 -11)" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#f3d36b"/>
+      <stop offset="1" stop-color="#f3d36b" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="radial-gradient11" cx="20.5" cy="600.3" fx="20.5" fy="600.3" r=".5" gradientTransform="translate(-3.7 6882.9) scale(11 -11)" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#f3d36b"/>
+      <stop offset="1" stop-color="#f3d36b" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="radial-gradient12" cx="20.5" cy="600.3" fx="20.5" fy="600.3" r=".5" gradientTransform="translate(3.9 6869.1) scale(11 -11)" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#f3d36b"/>
+      <stop offset="1" stop-color="#f3d36b" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="radial-gradient13" cx="20.5" cy="600.3" fx="20.5" fy="600.3" r=".5" gradientTransform="translate(11.5 6855.1) scale(11 -11)" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#f3d36b"/>
+      <stop offset="1" stop-color="#f3d36b" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="radial-gradient14" cx="20.5" cy="600.3" fx="20.5" fy="600.3" r=".5" gradientTransform="translate(20 6840.5) scale(11 -11)" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#f3d36b"/>
+      <stop offset="1" stop-color="#f3d36b" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="radial-gradient15" cx="20.5" cy="600.3" fx="20.5" fy="600.3" r=".5" gradientTransform="translate(30.5 6825.2) scale(11 -11)" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#f3d36b"/>
+      <stop offset="1" stop-color="#f3d36b" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="radial-gradient16" cx="20.5" cy="600.3" fx="20.5" fy="600.3" r=".5" gradientTransform="translate(157.6 6819.8) scale(11 -11)" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#f3d36b"/>
+      <stop offset="1" stop-color="#f3d36b" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="radial-gradient17" cx="20.5" cy="600.3" fx="20.5" fy="600.3" r=".5" gradientTransform="translate(173.2 6840) scale(11 -11)" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#f3d36b"/>
+      <stop offset="1" stop-color="#f3d36b" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="radial-gradient18" cx="20.5" cy="600.3" fx="20.5" fy="600.3" r=".5" gradientTransform="translate(182.9 6855.3) scale(11 -11)" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#f3d36b"/>
+      <stop offset="1" stop-color="#f3d36b" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="radial-gradient19" cx="20.5" cy="600.3" fx="20.5" fy="600.3" r=".5" gradientTransform="translate(191.7 6869.4) scale(11 -11)" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#f3d36b"/>
+      <stop offset="1" stop-color="#f3d36b" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="radial-gradient20" cx="20.5" cy="600.3" fx="20.5" fy="600.3" r=".5" gradientTransform="translate(200.7 6882.8) scale(11 -11)" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#f3d36b"/>
+      <stop offset="1" stop-color="#f3d36b" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="radial-gradient21" cx="20.5" cy="600.3" fx="20.5" fy="600.3" r=".5" gradientTransform="translate(211.5 6896.1) scale(11 -11)" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#f3d36b"/>
+      <stop offset="1" stop-color="#f3d36b" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="radial-gradient22" cx="20.5" cy="600.3" fx="20.5" fy="600.3" r=".5" gradientTransform="translate(227.1 6907.9) scale(11 -11)" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#f3d36b"/>
+      <stop offset="1" stop-color="#f3d36b" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="radial-gradient23" cx="20.5" cy="600.3" fx="20.5" fy="600.3" r=".5" gradientTransform="translate(247.5 6911.8) scale(11 -11)" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#f3d36b"/>
+      <stop offset="1" stop-color="#f3d36b" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="radial-gradient24" cx="20.5" cy="600.3" fx="20.5" fy="600.3" r=".5" gradientTransform="translate(267.3 6904.8) scale(11 -11)" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#f3d36b"/>
+      <stop offset="1" stop-color="#f3d36b" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="radial-gradient25" cx="20.5" cy="600.3" fx="20.5" fy="600.3" r=".5" gradientTransform="translate(280.9 6892.3) scale(11 -11)" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#f3d36b"/>
+      <stop offset="1" stop-color="#f3d36b" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="radial-gradient26" cx="20.5" cy="600.3" fx="20.5" fy="600.3" r=".5" gradientTransform="translate(291 6878.9) scale(11 -11)" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#f3d36b"/>
+      <stop offset="1" stop-color="#f3d36b" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="radial-gradient27" cx="20.5" cy="600.3" fx="20.5" fy="600.3" r=".5" gradientTransform="translate(299.7 6865.6) scale(11 -11)" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#f3d36b"/>
+      <stop offset="1" stop-color="#f3d36b" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="radial-gradient28" cx="20.5" cy="600.3" fx="20.5" fy="600.3" r=".5" gradientTransform="translate(308 6852.3) scale(11 -11)" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#f3d36b"/>
+      <stop offset="1" stop-color="#f3d36b" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="radial-gradient29" cx="20.5" cy="600.3" fx="20.5" fy="600.3" r=".5" gradientTransform="translate(316.7 6838.6) scale(11 -11)" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#f3d36b"/>
+      <stop offset="1" stop-color="#f3d36b" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="radial-gradient30" cx="20.5" cy="600.3" fx="20.5" fy="600.3" r=".5" gradientTransform="translate(327.4 6824.3) scale(11 -11)" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#f3d36b"/>
+      <stop offset="1" stop-color="#f3d36b" stop-opacity="0"/>
+    </radialGradient>
+    <clipPath id="clippath">
+      <circle class="st0" cx="86" cy="112" r="60"/>
+    </clipPath>
+    <radialGradient id="radial-gradient31" cx="21.8" cy="612.9" fx="21.8" fy="612.9" r=".5" gradientTransform="translate(-567 18498.7) scale(30 -30)" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#f3d36b"/>
+      <stop offset="1" stop-color="#f3d36b" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect class="st12" y="0" width="640" height="400" rx="6" ry="6"/>
+  <path class="st42" d="M0,0h640v178h10-13.8c0,.1-2.7.1-2.7.1h-8.3c0,0-2.7,0-2.7,0h-2.8c0,.1-2.7.1-2.7.1h-2.8c0,0-2.7.3-2.7.3h-2.8c0,0-2.7.3-2.7.3l-2.8.2-2.7.2-2.8.3-2.7.4-2.8.4-2.7.5-2.8.6-2.7.7-2.8.8-2.7,1-2.8,1-2.7,1.2-2.8,1.4-2.7,1.6-2.8,1.7-2.7,1.9-2.8,2.1-2.7,2.4-2.8,2.5-2.7,2.8-2.8,3-2.7,3.2-2.8,3.4-2.7,3.6-2.8,3.8-2.7,4-2.8,4.2-2.7,4.2-2.8,4.4-2.7,4.5-2.8,4.5-2.7,4.5-2.8,4.4-2.7,4.5-2.8,4.3-2.7,4.1-2.8,4-2.7,3.8-2.8,3.5-2.7,3.3-2.8,2.9-2.7,2.6-2.8,2.3-2.7,2-2.8,1.5-2.7,1.3-2.8.8-2.7.6-2.8.2h-2.7l-2.8-.3-2.7-.6-2.8-.9-2.7-1.2-2.8-1.6-2.7-2-2.8-2.3-2.7-2.7-2.8-3-2.7-3.3-2.8-3.5-2.7-3.8-2.8-4-2.7-4.2-2.8-4.3-2.7-4.5-2.8-4.4-2.7-4.5-2.8-4.5-2.7-4.5-2.8-4.3-2.7-4.3-2.8-4.1-2.7-4-2.8-3.8-2.7-3.6-2.8-3.4-2.7-3.2-2.8-2.9-2.7-2.8-2.8-2.5-2.7-2.3-2.8-2.1-2.7-1.9-2.8-1.7-2.7-1.5-2.8-1.4-2.7-1.2-2.8-1-2.7-1-2.8-.7-2.7-.7-2.8-.6-2.8-.5-2.7-.4-2.8-.4-2.7-.2-2.8-.3-2.7-.2h-2.8c0,0-2.7-.2-2.7-.2h-2.8c0,0-2.7,0-2.7,0h-8.3c0,0-2.7.2-2.7.2h-2.8c0,0-2.7.3-2.7.3l-2.8.2-2.7.2-2.8.4-2.7.4-2.8.5-2.7.5-2.8.7-2.7.8-2.8.9-2.7,1-2.8,1.3-2.7,1.3-2.8,1.6-2.7,1.7-2.8,2-2.7,2.2-2.8,2.4-2.7,2.6-2.8,2.9-2.7,3.2-2.8,3.4-2.7,3.6-2.8,3.9-2.7,4.2-2.8,4.3-2.7,4.6-2.8,4.7-2.7,4.9-2.8,5-2.7,5.1-2.8,5.1-2.7,5.2-2.8,5.1-2.7,5-2.8,5-2.7,4.7-2.8,4.6-2.7,4.4-2.8,4-2.7,3.8-2.8,3.4-2.7,3-2.8,2.6-2.7,2.3-2.8,1.8-2.7,1.4-2.8,1.1-2.7.6-2.8.3h-2.7l-2.8-.3-2.7-.6-2.8-1-2.7-1.4-2.8-1.8-2.7-2.3-2.8-2.6-2.7-3-2.8-3.4-2.7-3.8-2.8-4-2.7-4.3-2.8-4.6-2.7-4.8-2.8-4.9-2.7-5.1-2.8-5.1-2.7-5.1-2.8-5.2-2.7-5.1-2.8-5-2.7-4.8-2.8-4.8-2.7-4.5-2.8-4.4-2.7-4.1-2.8-3.9-2.7-3.7-2.8-3.4-2.7-3.2-2.8-2.9-2.7-2.6-2.8-2.5-2.7-2.1-2.8-2-2.7-1.8-2.8-1.5-2.7-1.4-2.8-1.2-2.7-1.1-2.8-.9-2.7-.8-2.8-.7-2.8-.5-2.7-.5-2.8-.4-2.7-.4-2.8-.3-2.7-.2-2.8-.2-2.7-.2h-2.8c0-.1-2.7-.2-2.7-.2h-2.8c0,0-2.7-.2-2.7-.2h-5.5c0,0-2.8,0-2.8,0H.9c0-.1-2.8-.1-2.8-.1h-5.5L0,0Z"/>
+  <polygon class="st9" points="-10 178 -5.2 178 -.3 178 4.5 178.1 9.4 178.1 14.2 178.2 19 178.3 23.9 178.4 28.7 178.7 29.1 178.7 26.3 228.6 26 228.6 22 228.4 17.8 228.3 13.4 228.2 8.8 228.1 4.2 228.1 -.5 228 -5.3 228 -10.1 228 -10 178"/>
+  <ellipse class="st43" cx="9.1" cy="208.1" rx="7.5" ry="6" transform="translate(-199.1 215) rotate(-89.4)"/>
+  <polygon class="st9" points="29.1 178.7 33.7 179 38.3 179.4 42.9 180 47.5 180.7 52.2 181.8 56.8 183.1 61.4 184.8 66 186.9 66.8 187.3 43.6 231.1 43.4 231 42.5 230.8 41.4 230.5 40 230.2 38.1 229.8 35.8 229.4 33 229.1 29.8 228.8 26.3 228.6 29.1 178.7"/>
+  <ellipse class="st43" cx="42.1" cy="210.2" rx="7.5" ry="6" transform="translate(-172.3 211) rotate(-78.9)"/>
+  <polygon class="st9" points="66.8 187.3 70.2 189.3 73.6 191.5 77 194.1 80.4 197.1 83.8 200.4 87.3 204.1 90.7 208.2 94.1 212.6 94.1 212.6 57.3 239.5 57.3 239.5 54.5 237 51.9 235.1 49.7 233.7 47.8 232.6 46.3 232 45.2 231.5 44.3 231.3 43.6 231.1 66.8 187.3"/>
+  <ellipse class="st43" cx="60.9" cy="218.4" rx="7.5" ry="6" transform="translate(-141.3 115.8) rotate(-47.5)"/>
+  <polygon class="st10" points="94.1 212.6 95.7 214.9 97.4 217.3 99 219.8 100.7 222.3 102.3 224.9 104 227.6 105.6 230.4 107.3 233.2 107.9 234.4 70.5 255.8 69.8 254.8 68.2 252.5 66.6 250.2 65 248.1 63.4 246.1 61.8 244.2 60.3 242.5 58.8 241 57.3 239.5 94.1 212.6"/>
+  <ellipse class="st43" cx="78.6" cy="237" rx="8.5" ry="4" transform="translate(-114.8 79) rotate(-32.4)"/>
+  <circle class="st41" cx="89.8" cy="229.9" r="5.5"/>
+  <polyline class="st7" points="94.1 212.6 95.7 214.9 97.4 217.3 99 219.8 100.7 222.3 102.3 224.9 104 227.6 105.6 230.4 107.3 233.2 107.9 234.4"/>
+  <polygon class="st10" points="107.9 234.4 109 236.3 110.1 238.3 111.2 240.2 112.3 242.2 113.4 244.2 114.5 246.3 115.6 248.3 116.7 250.3 116.9 250.6 79.4 270.6 79.3 270.4 78.2 268.5 77.1 266.5 76 264.7 74.9 262.8 73.8 261 72.7 259.2 71.6 257.5 70.5 255.8 107.9 234.4"/>
+  <ellipse class="st43" cx="89.9" cy="254.6" rx="8.5" ry="4" transform="translate(-111.5 74.8) rotate(-28.8)"/>
+  <circle class="st44" cx="101.1" cy="248.4" r="5.5"/>
+  <polyline class="st7" points="107.9 234.4 109 236.3 110.1 238.3 111.2 240.2 112.3 242.2 113.4 244.2 114.5 246.3 115.6 248.3 116.7 250.3 116.9 250.6"/>
+  <polygon class="st10" points="116.9 250.6 117.7 252.2 118.6 253.8 119.5 255.5 120.4 257.1 121.3 258.8 122.1 260.4 123 262.1 123.9 263.7 124.6 264.9 87.4 285 86.7 283.7 85.8 282 84.9 280.4 83.9 278.7 83 277.1 82.1 275.4 81.2 273.8 80.3 272.2 79.4 270.6 116.9 250.6"/>
+  <ellipse class="st43" cx="98.3" cy="269.7" rx="8.5" ry="4" transform="translate(-115.4 78.1) rotate(-28.1)"/>
+  <circle class="st49" cx="109.5" cy="263.7" r="5.5"/>
+  <polyline class="st7" points="116.9 250.6 117.7 252.2 118.6 253.8 119.5 255.5 120.4 257.1 121.3 258.8 122.1 260.4 123 262.1 123.9 263.7 124.6 264.9"/>
+  <polygon class="st10" points="124.6 264.9 125.4 266.6 126.3 268.2 127.2 269.8 128.1 271.4 129 273 129.8 274.5 130.7 276.1 131.6 277.6 132.1 278.6 95.8 299.7 95.1 298.7 94.1 296.9 93.1 295.2 92.2 293.5 91.2 291.8 90.2 290.1 89.3 288.4 88.3 286.7 87.4 285 124.6 264.9"/>
+  <ellipse class="st43" cx="106.2" cy="284" rx="8.5" ry="4" transform="translate(-124.4 87.1) rotate(-29)"/>
+  <circle class="st48" cx="117.2" cy="277.9" r="5.5"/>
+  <polyline class="st7" points="124.6 264.9 125.4 266.6 126.3 268.2 127.2 269.8 128.1 271.4 129 273 129.8 274.5 130.7 276.1 131.6 277.6 132.1 278.6"/>
+  <polygon class="st10" points="132.1 278.6 133.1 280.3 134.1 281.9 135.1 283.6 136.1 285.2 137.1 286.7 138.1 288.3 139.1 289.8 140.1 291.3 140.3 291.6 105.7 315.4 105.4 315 104.1 313.1 102.8 311.2 101.6 309.3 100.4 307.4 99.2 305.5 98 303.6 96.9 301.7 95.8 299.7 132.1 278.6"/>
+  <ellipse class="st43" cx="114.8" cy="298.7" rx="8.5" ry="4" transform="translate(-140.8 106.2) rotate(-32)"/>
+  <circle class="st51" cx="125.5" cy="292" r="5.5"/>
+  <polyline class="st7" points="132.1 278.6 133.1 280.3 134.1 281.9 135.1 283.6 136.1 285.2 137.1 286.7 138.1 288.3 139.1 289.8 140.1 291.3 140.3 291.6"/>
+  <polygon class="st10" points="140.3 291.6 141.4 293.2 142.5 294.7 143.6 296.1 144.7 297.6 145.8 298.9 146.9 300.2 148 301.5 149.1 302.6 149.7 303.3 119.9 332.9 118.7 331.7 116.9 329.7 115.1 327.7 113.4 325.7 111.7 323.7 110.2 321.6 108.6 319.6 107.1 317.5 105.7 315.4 140.3 291.6"/>
+  <ellipse class="st43" cx="125.3" cy="313.8" rx="8.5" ry="4" transform="translate(-168.7 147.2) rotate(-38.7)"/>
+  <circle class="st50" cx="135.2" cy="305.9" r="5.5"/>
+  <polyline class="st7" points="140.3 291.6 141.4 293.2 142.5 294.7 143.6 296.1 144.7 297.6 145.8 298.9 146.9 300.2 148 301.5 149.1 302.6 149.7 303.3"/>
+  <polygon class="st10" points="149.7 303.3 151.2 304.7 152.6 306 154 307.2 155.5 308.2 156.9 309.2 158.3 310 159.8 310.8 161.2 311.4 162 311.7 147.9 351.3 145.7 350.4 141.8 348.7 138.1 346.8 134.5 344.8 131.2 342.6 128.1 340.2 125.2 337.8 122.4 335.4 119.9 332.9 149.7 303.3"/>
+  <ellipse class="st43" cx="141.5" cy="329.2" rx="8.5" ry="4" transform="translate(-209.9 259.4) rotate(-55.5)"/>
+  <circle class="st45" cx="148.7" cy="318.9" r="5.5"/>
+  <polyline class="st7" points="149.7 303.3 151.2 304.7 152.6 306 154 307.2 155.5 308.2 156.9 309.2 158.3 310 159.8 310.8 161.2 311.4 162 311.7"/>
+  <polygon class="st10" points="162 311.7 163.7 312.2 165.5 312.6 167.2 312.9 169 313 170.8 313 172.5 312.9 174.3 312.7 176 312.3 176.8 312.1 188.6 352.4 186.4 353 181.3 354.1 176.3 354.7 171.7 355 167.8 355 163.1 354.7 158 354 152.9 352.8 147.9 351.3 162 311.7"/>
+  <ellipse class="st43" cx="168.9" cy="338.2" rx="8.5" ry="4" transform="translate(-172.2 501.2) rotate(-89)"/>
+  <circle class="st52" cx="169.1" cy="325.6" r="5.5"/>
+  <polyline class="st7" points="162 311.7 163.7 312.2 165.5 312.6 167.2 312.9 169 313 170.8 313 172.5 312.9 174.3 312.7 176 312.3 176.8 312.1"/>
+  <polygon class="st10" points="176.8 312.1 178.4 311.6 179.9 310.9 181.4 310.2 183 309.3 184.5 308.3 186.1 307.1 187.6 305.8 189.1 304.4 189.4 304.2 218.5 334.4 218.1 334.8 215.2 337.5 212.1 340.1 208.7 342.6 205.1 345 201.3 347.2 197.3 349.2 193 350.9 188.6 352.4 176.8 312.1"/>
+  <ellipse class="st43" cx="196.5" cy="330.6" rx="4" ry="8.5" transform="translate(-145.6 155) rotate(-32.1)"/>
+  <circle class="st47" cx="189.8" cy="319.9" r="5.5"/>
+  <polyline class="st7" points="176.8 312.1 178.4 311.6 179.9 310.9 181.4 310.2 183 309.3 184.5 308.3 186.1 307.1 187.6 305.8 189.1 304.4 189.4 304.2"/>
+  <polygon class="st10" points="189.4 304.2 190.5 303.1 191.6 302 192.7 300.7 193.8 299.5 194.9 298.1 196 296.7 197.1 295.3 198.2 293.8 198.9 292.7 233.3 316.9 232.3 318.4 230.7 320.4 229.2 322.5 227.6 324.5 225.9 326.5 224.2 328.5 222.4 330.5 220.5 332.5 218.5 334.4 189.4 304.2"/>
+  <ellipse class="st43" cx="213.5" cy="315.2" rx="4" ry="8.5" transform="translate(-165.4 278.1) rotate(-50.3)"/>
+  <circle class="st46" cx="203.8" cy="307.1" r="5.5"/>
+  <polyline class="st7" points="189.4 304.2 190.5 303.1 191.6 302 192.7 300.7 193.8 299.5 194.9 298.1 196 296.7 197.1 295.3 198.2 293.8 198.9 292.7"/>
+  <polygon class="st10" points="198.9 292.7 199.9 291.3 200.9 289.8 201.9 288.3 202.9 286.8 203.9 285.2 204.9 283.6 205.9 282 206.8 280.3 207.1 279.9 243.3 301.3 243.1 301.7 241.9 303.6 240.8 305.5 239.6 307.4 238.4 309.4 237.1 311.3 235.9 313.1 234.6 315 233.3 316.9 198.9 292.7"/>
+  <ellipse class="st43" cx="224.3" cy="300.1" rx="4" ry="8.5" transform="translate(-149.3 328.7) rotate(-57.6)"/>
+  <circle class="st34" cx="213.6" cy="293.4" r="5.5"/>
+  <polyline class="st7" points="198.9 292.7 199.9 291.3 200.9 289.8 201.9 288.3 202.9 286.8 203.9 285.2 204.9 283.6 205.9 282 206.8 280.3 207.1 279.9"/>
+  <polygon class="st10" points="207.1 279.9 207.9 278.4 208.8 276.9 209.7 275.3 210.6 273.8 211.5 272.2 212.3 270.6 213.2 269 214.1 267.4 214.5 266.6 251.6 286.7 251.2 287.6 250.2 289.3 249.3 291 248.3 292.7 247.3 294.4 246.3 296.1 245.3 297.8 244.4 299.5 243.3 301.3 207.1 279.9"/>
+  <ellipse class="st43" cx="232.9" cy="285.7" rx="4" ry="8.5" transform="translate(-130.1 349.6) rotate(-60.8)"/>
+  <circle class="st37" cx="221.8" cy="279.6" r="5.5"/>
+  <polyline class="st7" points="207.1 279.9 207.9 278.4 208.8 276.9 209.7 275.3 210.6 273.8 211.5 272.2 212.3 270.6 213.2 269 214.1 267.4 214.5 266.6"/>
+  <polygon class="st10" points="214.5 266.6 215.4 265 216.3 263.3 217.2 261.7 218.1 260.1 218.9 258.4 219.8 256.8 220.7 255.1 221.6 253.5 221.9 252.8 259.3 272.8 259 273.4 258.1 275.1 257.2 276.7 256.3 278.3 255.3 280 254.4 281.7 253.5 283.3 252.6 285 251.6 286.7 214.5 266.6"/>
+  <ellipse class="st43" cx="240.5" cy="271.8" rx="4" ry="8.5" transform="translate(-112.5 355.9) rotate(-61.9)"/>
+  <circle class="st31" cx="229.4" cy="265.8" r="5.5"/>
+  <polyline class="st7" points="214.5 266.6 215.4 265 216.3 263.3 217.2 261.7 218.1 260.1 218.9 258.4 219.8 256.8 220.7 255.1 221.6 253.5 221.9 252.8"/>
+  <polygon class="st10" points="221.9 252.8 222.8 251.2 223.7 249.6 224.6 247.9 225.4 246.3 226.3 244.7 227.2 243.1 228.1 241.5 229 239.9 229.7 238.5 267.2 259.4 266.4 260.7 265.6 262.1 264.7 263.6 263.8 265.1 262.9 266.6 262 268.1 261.1 269.7 260.2 271.3 259.3 272.8 221.9 252.8"/>
+  <ellipse class="st43" cx="248.2" cy="257.9" rx="4" ry="8.5" transform="translate(-96.9 353) rotate(-61.5)"/>
+  <circle class="st36" cx="237" cy="251.8" r="5.5"/>
+  <polyline class="st7" points="221.9 252.8 222.8 251.2 223.7 249.6 224.6 247.9 225.4 246.3 226.3 244.7 227.2 243.1 228.1 241.5 229 239.9 229.7 238.5"/>
+  <polygon class="st10" points="229.7 238.5 230.8 236.5 231.9 234.6 233 232.7 234.1 230.8 235.2 228.9 236.3 227.1 237.4 225.3 238.5 223.6 238.8 223.2 276 246.8 275.8 247 274.8 248.4 273.7 249.8 272.6 251.3 271.6 252.8 270.5 254.4 269.4 256 268.3 257.7 267.2 259.4 229.7 238.5"/>
+  <ellipse class="st43" cx="256.7" cy="243.8" rx="4" ry="8.5" transform="translate(-83.7 341.2) rotate(-59.5)"/>
+  <circle class="st38" cx="245.5" cy="237.2" r="5.5"/>
+  <polyline class="st7" points="229.7 238.5 230.8 236.5 231.9 234.6 233 232.7 234.1 230.8 235.2 228.9 236.3 227.1 237.4 225.3 238.5 223.6 238.8 223.2"/>
+  <polygon class="st10" points="238.8 223.2 240.3 220.8 241.8 218.5 243.4 216.2 244.9 214 246.5 211.9 248 209.9 249.5 207.9 251.1 206 251.1 206 286.9 236 286.9 236 285.7 236.9 284.4 237.9 283.1 239.1 281.8 240.4 280.4 241.8 279 243.3 277.5 245 276 246.8 238.8 223.2"/>
+  <ellipse class="st43" cx="267" cy="229.8" rx="4" ry="8.5" transform="translate(-75.3 313.1) rotate(-54.4)"/>
+  <circle class="st32" cx="256" cy="221.9" r="5.5"/>
+  <polyline class="st7" points="238.8 223.2 240.3 220.8 241.8 218.5 243.4 216.2 244.9 214 246.5 211.9 248 209.9 249.5 207.9 251.1 206 251.1 206"/>
+  <polygon class="st9" points="251.1 206 253.8 202.9 256.6 199.9 259.3 197.3 262.1 194.9 264.8 192.7 267.6 190.7 270.3 188.9 273.1 187.4 273.1 187.4 296.4 231.1 296.4 231.1 295.8 231.2 295.1 231.4 294.3 231.7 293.3 232.1 292.1 232.7 290.6 233.5 288.8 234.6 286.9 236 251.1 206"/>
+  <ellipse class="st43" cx="280.8" cy="217.2" rx="6" ry="7.5" transform="translate(-73.9 231.3) rotate(-40)"/>
+  <polygon class="st9" points="273.1 187.4 277.6 185.2 282.1 183.5 286.6 182.1 291.1 181 295.6 180.2 300.1 179.6 304.7 179.2 309.2 178.9 309.4 178.9 312 228.8 311.8 228.8 308.7 229 305.8 229.3 303.3 229.6 301.2 229.9 299.5 230.3 298.3 230.6 297.3 230.9 296.4 231.1 273.1 187.4"/>
+  <ellipse class="st43" cx="297.2" cy="210.4" rx="6" ry="7.5" transform="translate(-36.2 64.1) rotate(-11.6)"/>
+  <polygon class="st9" points="309.4 178.9 314.2 178.7 319.1 178.6 323.9 178.6 328.7 178.7 333.6 178.9 338.4 179.3 343.3 179.8 348.1 180.5 348.3 180.6 339.8 229.8 339.7 229.7 337 229.4 334 229.1 330.7 228.8 327 228.7 323.3 228.6 319.4 228.6 315.6 228.6 312 228.8 309.4 178.9"/>
+  <ellipse class="st43" cx="327.8" cy="208.7" rx="7.5" ry="6" transform="translate(107.8 529) rotate(-88)"/>
+  <polygon class="st9" points="348.3 180.6 352.6 181.4 356.9 182.5 361.2 183.9 365.5 185.6 369.8 187.6 374.1 190.1 378.4 193.1 382.7 196.5 383 196.8 351.5 232.8 351.3 232.8 349.4 232 347.9 231.6 346.7 231.3 345.6 231 344.6 230.7 343.3 230.4 341.7 230.1 339.8 229.8 348.3 180.6"/>
+  <ellipse class="st43" cx="353.6" cy="212.9" rx="7.5" ry="6" transform="translate(16.5 451.1) rotate(-66.3)"/>
+  <polygon class="st10" points="383 196.8 385.6 199.2 388.3 201.8 390.9 204.6 393.5 207.6 396.2 210.8 398.8 214.2 401.5 217.8 404.1 221.6 404.1 221.6 368.2 246.4 368.2 246.4 365.7 243.6 363.3 241.1 361 239 358.7 237.2 356.7 235.7 354.7 234.5 353 233.6 351.5 232.8 383 196.8"/>
+  <ellipse class="st43" cx="372.7" cy="225.4" rx="8.5" ry="4" transform="translate(-57.3 294.6) rotate(-40.3)"/>
+  <circle class="st29" cx="383.1" cy="216.5" r="5.5"/>
+  <polyline class="st7" points="383 196.8 385.6 199.2 388.3 201.8 390.9 204.6 393.5 207.6 396.2 210.8 398.8 214.2 401.5 217.8 404.1 221.6 404.1 221.6"/>
+  <polygon class="st10" points="404.1 221.6 405.4 223.5 406.7 225.5 408.1 227.5 409.4 229.5 410.7 231.6 412 233.6 413.4 235.8 414.7 237.9 414.9 238.2 378.7 260.6 378.5 260.3 377.1 258.3 375.8 256.4 374.5 254.6 373.2 252.8 372 251.1 370.7 249.4 369.4 247.9 368.2 246.4 404.1 221.6"/>
+  <ellipse class="st43" cx="387.8" cy="243.6" rx="8.5" ry="4" transform="translate(-70.1 248.9) rotate(-32.8)"/>
+  <circle class="st30" cx="398.7" cy="236.7" r="5.5"/>
+  <polyline class="st7" points="404.1 221.6 405.4 223.5 406.7 225.5 408.1 227.5 409.4 229.5 410.7 231.6 412 233.6 413.4 235.8 414.7 237.9 414.9 238.2"/>
+  <polygon class="st10" points="414.9 238.2 416 240 417.1 241.8 418.2 243.6 419.3 245.4 420.4 247.2 421.5 249 422.6 250.8 423.7 252.6 423.7 252.6 387.7 274.7 387.7 274.7 386.6 272.9 385.4 271.1 384.3 269.3 383.1 267.5 382 265.7 380.9 264 379.8 262.3 378.7 260.6 414.9 238.2"/>
+  <ellipse class="st43" cx="397.6" cy="258.7" rx="8.5" ry="4" transform="translate(-76.6 245) rotate(-31.4)"/>
+  <circle class="st33" cx="408.4" cy="252" r="5.5"/>
+  <polyline class="st7" points="414.9 238.2 416 240 417.1 241.8 418.2 243.6 419.3 245.4 420.4 247.2 421.5 249 422.6 250.8 423.7 252.6 423.7 252.6"/>
+  <polygon class="st10" points="423.7 252.6 424.7 254.2 425.7 255.8 426.7 257.4 427.7 259 428.6 260.5 429.6 262.1 430.6 263.6 431.6 265.1 432.1 265.8 397 289.1 396.5 288.3 395.3 286.6 394.2 284.9 393.1 283.2 392 281.5 390.9 279.8 389.8 278.1 388.8 276.4 387.7 274.7 423.7 252.6"/>
+  <ellipse class="st43" cx="406.5" cy="272.8" rx="8.5" ry="4" transform="translate(-82.9 259.4) rotate(-32.3)"/>
+  <circle class="st35" cx="417.2" cy="266.1" r="5.5"/>
+  <polyline class="st7" points="423.7 252.6 424.7 254.2 425.7 255.8 426.7 257.4 427.7 259 428.6 260.5 429.6 262.1 430.6 263.6 431.6 265.1 432.1 265.8"/>
+  <polygon class="st10" points="432.1 265.8 433.2 267.4 434.3 269 435.4 270.6 436.5 272.2 437.6 273.7 438.7 275.2 439.8 276.6 440.9 278 441 278.1 408.2 304.4 408 304.3 406.5 302.4 405.1 300.5 403.7 298.6 402.3 296.7 400.9 294.8 399.6 292.9 398.3 291 397 289.1 432.1 265.8"/>
+  <ellipse class="st43" cx="416" cy="286.9" rx="8.5" ry="4" transform="translate(-89.2 296.7) rotate(-35.7)"/>
+  <circle class="st21" cx="426.2" cy="279.5" r="5.5"/>
+  <polyline class="st7" points="432.1 265.8 433.2 267.4 434.3 269 435.4 270.6 436.5 272.2 437.6 273.7 438.7 275.2 439.8 276.6 440.9 278 441 278.1"/>
+  <polygon class="st10" points="441 278.1 442.2 279.6 443.4 281 444.6 282.4 445.8 283.7 447 285 448.2 286.1 449.4 287.3 450.6 288.3 451.4 289 425 321.6 423.6 320.4 421.4 318.5 419.2 316.6 417.2 314.6 415.3 312.6 413.4 310.6 411.6 308.5 409.9 306.5 408.2 304.4 441 278.1"/>
+  <ellipse class="st43" cx="427.9" cy="301.5" rx="8.5" ry="4" transform="translate(-89.6 380.1) rotate(-43.8)"/>
+  <circle class="st26" cx="437" cy="292.8" r="5.5"/>
+  <polyline class="st7" points="441 278.1 442.2 279.6 443.4 281 444.6 282.4 445.8 283.7 447 285 448.2 286.1 449.4 287.3 450.6 288.3 451.4 289"/>
+  <polygon class="st10" points="451.4 289 453.1 290.2 454.7 291.4 456.4 292.4 458 293.3 459.7 294 461.3 294.6 463 295.1 464.6 295.5 464.8 295.6 457.2 336.9 456.6 336.8 452.2 335.7 447.8 334.4 443.5 332.8 439.4 330.9 435.4 328.8 431.7 326.5 428.3 324.1 425 321.6 451.4 289"/>
+  <ellipse class="st43" cx="447" cy="315.9" rx="8.5" ry="4" transform="translate(-33.3 578.3) rotate(-63.9)"/>
+  <circle class="st20" cx="452.6" cy="304.6" r="5.5"/>
+  <polyline class="st7" points="451.4 289 453.1 290.2 454.7 291.4 456.4 292.4 458 293.3 459.7 294 461.3 294.6 463 295.1 464.6 295.5 464.8 295.6"/>
+  <polygon class="st10" points="464.8 295.6 466.6 295.8 468.4 296 470.1 296 471.9 296 473.6 295.8 475.4 295.5 477.2 295.1 478.9 294.6 479.6 294.3 494.6 333.6 492.9 334.2 488.2 335.6 483.4 336.8 478.7 337.5 474.2 337.9 470.2 338 466.4 337.9 461.9 337.6 457.2 336.9 464.8 295.6"/>
+  <ellipse class="st43" cx="473.9" cy="321.1" rx="4" ry="8.5" transform="translate(-20.2 32.1) rotate(-3.8)"/>
+  <circle class="st19" cx="473" cy="308.5" r="5.5"/>
+  <polyline class="st7" points="464.8 295.6 466.6 295.8 468.4 296 470.1 296 471.9 296 473.6 295.8 475.4 295.5 477.2 295.1 478.9 294.6 479.6 294.3"/>
+  <polygon class="st10" points="479.6 294.3 481.1 293.7 482.7 292.9 484.2 292 485.7 291.1 487.3 290 488.8 288.8 490.4 287.4 491.9 286 492 285.9 521.2 316.2 521 316.4 518.3 318.8 515.4 321.3 512.4 323.6 509.2 325.9 505.9 328 502.3 330.1 498.5 331.9 494.6 333.6 479.6 294.3"/>
+  <ellipse class="st43" cx="499.8" cy="312" rx="4" ry="8.5" transform="translate(-89 332.8) rotate(-34)"/>
+  <circle class="st24" cx="492.8" cy="301.5" r="5.5"/>
+  <polyline class="st7" points="479.6 294.3 481.1 293.7 482.7 292.9 484.2 292 485.7 291.1 487.3 290 488.8 288.8 490.4 287.4 491.9 286 492 285.9"/>
+  <polygon class="st10" points="492 285.9 493.2 284.7 494.4 283.5 495.6 282.1 496.9 280.8 498.1 279.3 499.3 277.8 500.5 276.3 501.7 274.7 501.8 274.5 535.5 299.7 535.4 299.9 533.8 302 532.1 304 530.5 306.1 528.7 308.1 526.9 310.2 525.1 312.2 523.2 314.2 521.2 316.2 492 285.9"/>
+  <ellipse class="st43" cx="516" cy="297.2" rx="4" ry="8.5" transform="translate(-45.8 494.6) rotate(-49.3)"/>
+  <circle class="st23" cx="506.4" cy="289" r="5.5"/>
+  <polyline class="st7" points="492 285.9 493.2 284.7 494.4 283.5 495.6 282.1 496.9 280.8 498.1 279.3 499.3 277.8 500.5 276.3 501.7 274.7 501.8 274.5"/>
+  <polygon class="st10" points="501.8 274.5 502.8 273.2 503.8 271.8 504.8 270.4 505.8 269 506.8 267.6 507.7 266.1 508.7 264.6 509.7 263.1 510.4 262 545.8 284.8 545.1 286 543.9 287.7 542.8 289.4 541.6 291.1 540.4 292.8 539.2 294.6 538 296.3 536.8 298 535.5 299.7 501.8 274.5"/>
+  <ellipse class="st43" cx="526.9" cy="282.8" rx="4" ry="8.5" transform="translate(-4.1 557.8) rotate(-55.6)"/>
+  <circle class="st22" cx="516.5" cy="275.6" r="5.5"/>
+  <polyline class="st7" points="501.8 274.5 502.8 273.2 503.8 271.8 504.8 270.4 505.8 269 506.8 267.6 507.7 266.1 508.7 264.6 509.7 263.1 510.4 262"/>
+  <polygon class="st10" points="510.4 262 511.4 260.5 512.4 258.9 513.4 257.4 514.3 255.8 515.3 254.2 516.3 252.6 517.3 251 518.3 249.3 518.5 249 554.6 271 554.4 271.4 553.3 273 552.3 274.7 551.2 276.4 550.2 278 549.1 279.7 548 281.4 546.9 283.1 545.8 284.8 510.4 262"/>
+  <ellipse class="st43" cx="536" cy="268.9" rx="4" ry="8.5" transform="translate(25 582.7) rotate(-58.2)"/>
+  <circle class="st25" cx="525.2" cy="262.3" r="5.5"/>
+  <polyline class="st7" points="510.4 262 511.4 260.5 512.4 258.9 513.4 257.4 514.3 255.8 515.3 254.2 516.3 252.6 517.3 251 518.3 249.3 518.5 249"/>
+  <polygon class="st10" points="518.5 249 519.5 247.4 520.5 245.7 521.5 244.1 522.5 242.5 523.5 240.9 524.5 239.3 525.5 237.7 526.4 236.1 526.8 235.5 563 258.2 562.7 258.6 561.7 260.1 560.7 261.6 559.7 263.1 558.7 264.7 557.7 266.2 556.7 267.8 555.6 269.4 554.6 271 518.5 249"/>
+  <ellipse class="st43" cx="544.3" cy="255.6" rx="4" ry="8.5" transform="translate(42 586.1) rotate(-58.5)"/>
+  <circle class="st27" cx="533.5" cy="249" r="5.5"/>
+  <polyline class="st7" points="518.5 249 519.5 247.4 520.5 245.7 521.5 244.1 522.5 242.5 523.5 240.9 524.5 239.3 525.5 237.7 526.4 236.1 526.8 235.5"/>
+  <polygon class="st10" points="526.8 235.5 527.9 233.8 529 232 530.1 230.3 531.2 228.6 532.3 226.9 533.4 225.3 534.5 223.6 535.6 222 536.1 221.2 572 246.1 571.5 246.7 570.5 248 569.4 249.3 568.4 250.7 567.3 252.1 566.2 253.5 565.2 255 564.1 256.6 563 258.2 526.8 235.5"/>
+  <ellipse class="st43" cx="553.1" cy="242.4" rx="4" ry="8.5" transform="translate(48 573.4) rotate(-56.9)"/>
+  <circle class="st28" cx="542.2" cy="235.3" r="5.5"/>
+  <polyline class="st7" points="526.8 235.5 527.9 233.8 529 232 530.1 230.3 531.2 228.6 532.3 226.9 533.4 225.3 534.5 223.6 535.6 222 536.1 221.2"/>
+  <polygon class="st10" points="536.1 221.2 537.7 219 539.2 216.9 540.8 214.8 542.3 212.8 543.8 210.8 545.4 208.9 546.9 207.1 548.5 205.3 548.5 205.3 582.9 236 582.9 236 581.6 236.9 580.4 237.9 579.1 239 577.7 240.2 576.3 241.5 574.9 242.9 573.5 244.4 572 246.1 536.1 221.2"/>
+  <ellipse class="st43" cx="563.5" cy="229.2" rx="4" ry="8.5" transform="translate(37.6 534.9) rotate(-52.3)"/>
+  <circle class="st17" cx="552.9" cy="221" r="5.5"/>
+  <polyline class="st7" points="536.1 221.2 537.7 219 539.2 216.9 540.8 214.8 542.3 212.8 543.8 210.8 545.4 208.9 546.9 207.1 548.5 205.3 548.5 205.3"/>
+  <polygon class="st9" points="548.5 205.3 551 202.6 553.5 200 556 197.7 558.6 195.5 561.1 193.5 563.6 191.6 566.2 190 568.7 188.5 569.4 188.1 593.1 231.3 592.9 231.4 592.2 231.5 591.4 231.8 590.4 232.1 589.3 232.5 588 233.1 586.4 233.8 584.7 234.8 582.9 236 548.5 205.3"/>
+  <ellipse class="st43" cx="577.2" cy="217.5" rx="6" ry="7.5" transform="translate(-7.2 414.8) rotate(-39.3)"/>
+  <polygon class="st9" points="569.4 188.1 573.8 185.9 578.2 184.1 582.6 182.6 587 181.5 591.4 180.6 595.8 179.9 600.2 179.4 604.6 179 604.8 179 608.5 228.8 608.4 228.8 605.3 229.1 602.5 229.4 600.2 229.7 598.2 230.1 596.6 230.5 595.3 230.8 594.2 231 593.1 231.3 569.4 188.1"/>
+  <ellipse class="st43" cx="593.8" cy="210.6" rx="6" ry="7.5" transform="translate(-32 137.9) rotate(-12.9)"/>
+  <polygon class="st9" points="604.8 179 609.6 178.7 614.5 178.4 619.3 178.3 624.1 178.2 629 178.1 633.8 178.1 638.7 178 643.5 178 643.7 178 643.9 228 643.7 228 638.9 228 634.2 228.1 629.5 228.1 625 228.2 620.6 228.3 616.3 228.4 612.3 228.6 608.5 228.8 604.8 179"/>
+  <ellipse class="st43" cx="624.8" cy="208.2" rx="6" ry="7.5" transform="translate(-3.5 10.9) rotate(-1)"/>
+  <polygon class="st9" points="643.7 178 644.5 178 645.3 178 646 178 646.8 178 647.6 178 648.3 178 649.1 178 649.9 178 650 178 650.1 228 650 228 649.2 228 648.4 228 647.7 228 646.9 228 646.2 228 645.4 228 644.6 228 643.9 228 643.7 178"/>
+  <ellipse class="st43" cx="646.9" cy="208" rx="6" ry="7.5" transform="translate(-.4 1.1) rotate(0)"/>
+  <path class="st0" d=""/>
+  <path class="st53" d="M376,687.9" marker-end="url(#ag)" marker-start="url(#ag)"/>
+  <text class="st14" transform="translate(238.8 150.2)"><tspan x="0" y="0">Mechanical competition</tspan></text>
+  <circle class="st2" cx="168.9" cy="334" r="16"/>
+  <line class="st5" x1="154" y1="339.6" x2="29.8" y2="133"/>
+  <line class="st5" x1="183.9" y1="328.4" x2="142.2" y2="91"/>
+  <circle class="st40" cx="86" cy="112" r="60"/>
+  <g class="st54">
+    <g>
+      <polygon class="st11" points="70.8 80.3 71.6 80.5 72.4 80.7 73.2 80.8 73.9 81 74.7 81.1 75.5 81.2 76.2 81.3 77 81.4 77.8 81.5 78.6 81.6 79.4 81.7 80.1 81.8 80.9 81.8 81.7 81.9 82.5 81.9 83.3 81.9 84 82 84.8 82 85.6 82 86.4 82 87.2 82 88 82 88.7 81.9 89.5 81.9 90.3 81.9 91.1 81.8 91.9 81.8 92.6 81.7 93.4 81.6 94.2 81.5 95 81.4 95.8 81.3 96.5 81.2 97.3 81.1 98.1 81 98.8 80.8 99.6 80.7 100.4 80.5 101.2 80.3 116.7 150.6 115.2 151 113.6 151.3 112.1 151.6 110.5 151.9 108.9 152.1 107.4 152.4 105.8 152.6 104.2 152.8 102.6 153 101.1 153.2 99.5 153.4 97.9 153.5 96.3 153.6 94.7 153.7 93.1 153.8 91.6 153.9 90 153.9 88.4 154 86.8 154 85.2 154 83.6 154 82 153.9 80.4 153.9 78.9 153.8 77.3 153.7 75.7 153.6 74.1 153.5 72.5 153.4 70.9 153.2 69.4 153 67.8 152.8 66.2 152.6 64.6 152.4 63.1 152.1 61.5 151.9 59.9 151.6 58.4 151.3 56.8 151 55.3 150.6 70.8 80.3"/>
+      <polyline class="st8" points="70.8 80.3 71.6 80.5 72.4 80.7 73.2 80.8 73.9 81 74.7 81.1 75.5 81.2 76.2 81.3 77 81.4 77.8 81.5 78.6 81.6 79.4 81.7 80.1 81.8 80.9 81.8 81.7 81.9 82.5 81.9 83.3 81.9 84 82 84.8 82 85.6 82 86.4 82 87.2 82 88 82 88.7 81.9 89.5 81.9 90.3 81.9 91.1 81.8 91.9 81.8 92.6 81.7 93.4 81.6 94.2 81.5 95 81.4 95.8 81.3 96.5 81.2 97.3 81.1 98.1 81 98.8 80.8 99.6 80.7 100.4 80.5 101.2 80.3"/>
+      <ellipse class="st43" cx="86" cy="139" rx="6.5" ry="11"/>
+      <circle class="st18" cx="86" cy="113" r="15"/>
+      <polyline class="st6" points="71.8 111.9 73 112.1 74.3 112.3 75.5 112.4 76.7 112.6 78 112.7 79.2 112.8 80.4 112.8 81.7 112.9 82.9 113 84.1 113 85.4 113 86.6 113 87.9 113 89.1 113 90.3 112.9 91.6 112.8 92.8 112.8 94 112.7 95.3 112.6 96.5 112.4 97.7 112.3 99 112.1 100.2 111.9"/>
+      <line class="st1" x1="72.5" y1="107" x2="71.1" y2="116.9"/>
+      <line class="st1" x1="99.5" y1="107" x2="100.9" y2="116.9"/>
+      <path class="st0" d=""/>
+      <path class="st39" d="M90,752.9" marker-end="url(#am)"/>
+    </g>
+  </g>
+  <text class="st15" transform="translate(11.4 42)"><tspan x="0" y="0">Cytoskeletal dynamics</tspan></text>
+  <text class="st13" transform="translate(149.5 100.9)"><tspan x="0" y="0">Shape sensing</tspan></text>
+  <g>
+    <path class="st3" d="M236.7,182.3c21.9-11.5,60.9-22.2,85.1-22.2s59.2,10.9,84.9,22.6"/>
+    <polygon class="st53" points="250.3 182.9 250 180.9 237 182.5 246 172.9 244.5 171.6 231.8 185.1 250.3 182.9"/>
+    <polygon class="st53" points="393.2 183.8 393.4 181.8 406.5 182.7 397 173.6 398.4 172.2 411.8 185.1 393.2 183.8"/>
+  </g>
+  <g>
+    <path class="st4" d="M103.5,111.8c7.7,0,14-6.3,14-14s-5.2-9.1-11.1-12.4"/>
+    <polygon class="st16" points="114.2 85.6 114 86.7 106.5 85.5 111.4 91.3 110.6 92 103.5 83.8 114.2 85.6"/>
+  </g>
+</svg>

@@ -1,0 +1,34 @@
+# Site settings  ------------------------------------------------------------
+# These appear across the whole site. Safe to edit the values on the right.
+title: Paul Robin
+tagline: Theoretical physics of ions, fluids and living matter
+description: >-
+  CNRS researcher at Institut Curie (Physics of Cells and Cancer, Paris).
+  Theoretical physics of ion transport, osmoregulation and morphogenesis.
+author: Paul Robin
+email: paul.robin@curie.fr
+
+# Social / links (used in the footer and on the homepage).
+# Leave a value empty ("") to hide that link.
+github_username: ""
+scholar_url: "https://scholar.google.com/citations?user=HZvT-4YAAAAJ&hl=en"
+orcid_url: ""
+bluesky_url: ""
+cv_path: /assets/CV.pdf
+
+permalink: /research/:title.html   # web address of each research project page
+baseurl: ""
+url: ""
+
+# Build settings  -----------------------------------------------------------
+markdown: kramdown
+theme: minima
+plugins:
+  - jekyll-feed
+
+exclude:
+  - Gemfile
+  - Gemfile.lock
+  - README.md
+  - publish.sh
+  - vendor
